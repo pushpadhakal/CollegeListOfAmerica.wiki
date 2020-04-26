@@ -1,1 +1,5 @@
-[[Screenshots\1.PNG]]
+![](https://github.com/pushpadhakal/CollegeListOfAmerica/blob/master/CollegeListOfAmerica/Images/1.PNG)
+![](https://github.com/pushpadhakal/CollegeListOfAmerica/blob/master/CollegeListOfAmerica/Images/2.PNG)
+![](https://github.com/pushpadhakal/CollegeListOfAmerica/blob/master/CollegeListOfAmerica/Images/3.PNG)
+![](https://github.com/pushpadhakal/CollegeListOfAmerica/blob/master/CollegeListOfAmerica/Images/4.PNG)
+![](https://github.com/pushpadhakal/CollegeListOfAmerica/blob/master/CollegeListOfAmerica/Images/5.PNG)
